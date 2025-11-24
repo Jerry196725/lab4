@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<%- include('partials/head.ejs') %>
+<body>
+    <h1>The Solar System</h1>
+    <%- include('partials/nav.ejs') %>
+    <div class="content">
+        <h2>Planet Uranus</h2>
+        <img src="<%= planetUranus.image %>" alt="Uranus">
+        <p><%= planetUranus.description %></p>
+        <p><strong>Moons:</strong> <%= planetUranus.moons %></p>
+    </div>
+    <%- include('partials/footer.ejs') %>
+</body>
+</html>

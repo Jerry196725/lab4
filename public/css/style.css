@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: darkslateblue;
+    color: lightgray;
+    padding: 20px;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: gold;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5), 2px 2px 4px rgba(0, 0, 0, 0.8);
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+h2 {
+    color: skyblue;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 2em;
+}
+
+h3 {
+    color: orange;
+    text-align: center;
+    margin: 15px 0;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 15px;
+    text-align: center;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: white;
+    background-color: skyblue;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(135, 206, 235, 0.4);
+}
+
+.content {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.7);
+    margin: 20px auto;
+    display: block;
+}
+
+p {
+    line-height: 1.8;
+    margin: 15px 0;
+    font-size: 1.1em;
+}
+
+p strong {
+    color: gold;
+}
+
+.date {
+    color: skyblue;
+    font-style: italic;
+    text-align: center;
+}
+
+.explanation {
+    text-align: justify;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    color: darkgray;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+iframe {
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.7);
+    margin: 20px auto;
+    display: block;
+}
+
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    
+    h2 {
+        font-size: 1.5em;
+    }
+    
+    nav {
+        flex-direction: column;
+    }
+    
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+    
+    .content {
+        padding: 15px;
+    }
+}
